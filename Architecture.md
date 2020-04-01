@@ -1,7 +1,7 @@
 # Development
 
-* Backend: localhost:8000
-* Frontend: localhost:3000
+* Backend: localhost:8008 (through Nginx)
+* Frontend: localhost:3000 (straight through docker, to copy the live architecture)
 * Nginx
 * Docker + Docker Compose
 
@@ -19,9 +19,6 @@ fab dev.setup_db
 cd docker-compose up -d
 fab dev.loaddata
 ```
-
-
-
 
 # Production
 * Backend: api.<domain>
