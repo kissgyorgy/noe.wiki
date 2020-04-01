@@ -26,4 +26,4 @@ fab dev.loaddata
 * Backend hosting: AWS EC2
 * Frontend hosting: AWS S3 + Cloudfront + ACL
 * DNS: Cloudflare
-* Database: AWS RDS (MySQL)
+* Database: AWS RDS (PostGreSQL)
