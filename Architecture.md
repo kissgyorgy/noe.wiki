@@ -21,8 +21,8 @@ fab dev.loaddata
 ```
 
 # Production
-* Backend: api.<domain>
-* Frontend: <domain>
+* Backend: api.`<domain>`
+* Frontend: `<domain>`
 * Backend hosting: AWS EC2
 * Frontend hosting: AWS S3 + Cloudfront + ACL
 * DNS: Cloudflare
