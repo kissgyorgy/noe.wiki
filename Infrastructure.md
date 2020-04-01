@@ -1,0 +1,32 @@
+# Development
+
+* Backend: localhost:8000
+* Frontend: localhost:3000
+* Nginx
+* Docker + Docker Compose
+
+Make sure you have fabric installed:
+
+```bash 
+pip3 install fabric3
+```
+
+To start development, once you have checked out the repository run the following:
+
+```bash
+cd project-noe
+fab dev.setup_db
+cd docker-compose up -d
+fab dev.loaddata
+```
+
+
+
+
+# Production
+* Backend: api.<domain>
+* Frontend: <domain>
+* Backend hosting: AWS EC2
+* Frontend hosting: AWS S3 + Cloudfront + ACL
+* DNS: Cloudflare
+* Database: AWS RDS (MySQL)
