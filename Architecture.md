@@ -1,8 +1,8 @@
 # Development
 
-* Backend: localhost:8008 (through Nginx)
-* Frontend: localhost:3000 (straight through docker, to copy the live architecture)
-* Nginx
+* Backend: localhost:8000 (through Nginx)
+* Frontend: localhost:3003 (straight through docker, to copy the live architecture)
+* Nginx (on port 8000)
 * Docker + Docker Compose
 
 Make sure you have fabric installed:
