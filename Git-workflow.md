@@ -1,0 +1,1 @@
+We use trunk git workflow, which means we commit straight to `master` branch.
