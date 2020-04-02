@@ -8,7 +8,7 @@
 Make sure you have fabric installed:
 
 ```bash 
-poetry install fabric3
+pip install fabric3
 ```
 
 To start development, once you have checked out the repository run the following:
