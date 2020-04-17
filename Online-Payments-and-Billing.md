@@ -8,6 +8,8 @@ Billing means both receipts and VAT invoices. We use szamlazz.hu for billing.
 
 
 # Requirements
+We agreed with @andy on the followings:
+
 * Minden seatnek van paymentje
 * A transaction csak SimplePay Transactio
 * Helyszíni fizetésnek nincs transactionje
