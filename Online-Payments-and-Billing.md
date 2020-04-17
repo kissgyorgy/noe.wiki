@@ -26,3 +26,4 @@ We agreed with @yesokay on the followings:
 * Vezessük be a Termék kódot (kódban, nem adatbázisban): Név, Ár, Payment Method (Simple/OnSite)
 * Termék példák: Teszt Online (10000), Tesz onSite (12000), Beutaló (0), Fradi Kupon Online (5000), Vodafon Kupon OnSite (7500)
 
+![image](uploads/e6f2c890d19f9ead000cd2ad80208dce/image.png)
