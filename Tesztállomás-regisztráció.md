@@ -90,3 +90,36 @@ A Time Slot `usage` értékét megnöveljük az Appointmenthez tartozó Seatek s
 
 A rögzítést végző felhasználónak vállalnia kell, hogy a kiválasztott helyszínen és időszakban megjelenik.
 
+## Checkout
+A webes vásárlásokhoz hasonlóan a Checkout screen a "vásárlást" összegző oldal. 
+
+![image](uploads/491f1ea8bdad5667c94e08434d5cc100/image.png)
+
+> A képpel ellentétben, nem írjuk ki az egyesz személyekhez tartozó összeget.
+
+A ceruzára kattintva az adott Seatet és a hozzátartozó SurveyAnswereket is módosítani lehet. Ebben az esetben a Survey screen Tovább gombja egyből a Checkoutra irányítja vissza a felhasználót.
+
+A törtlésre kattintva egy már rögzített Seatet és a hozzátartozó SurveyAnswereket is töröljük.
+
+# Payments
+
+A fizetendő összeg megállapítása ezen a screenen történik.
+
+![image](uploads/b4feeb6d4deae8ce54d07b1177bb76ea/image.png)
+
+A legördülő listából ki lehet választani a fizetendő terméket. Ez az összes olyan Seatre vonatkozik, aki nem beutalóval érkezik. Külön termék van a helyszíni és az online fizetésre.
+
+> Jelenleg csak helyszíni fizetés létezik
+
+Ezen az oldalon a Tovább gomb véglegesíti az Appointmentet, azaz regisztrációt.
+
+Ennél a lépésnél állítjuk be az egyes Seat-ekhez a fizetendő terméket és annak összegét.
+
+Ezen felül, véglegesítjük az Appointmentet, amely az `is_registration_complete` mezőt állítja true-ra. Ennek során küldjük ki az Appointmenthez (nem a Seatekhez egyesével) megadott email címre az összes QR kódot kép csatolmányként. A kép tartalmazza magát a QR kódot is, illetve az azt helyettesítő számsort, ami a Seatet azonosítja és adott esetben a QR kódot helyettesítheti.
+
+## Registration Success
+![image](uploads/e2b7c9fd16af78d27e267341bbd8f3f4/image.png)
+
+Ez az oldal a felhasználónak visszajelzés arra, hogy minden rendben megtörtént. További teendője nincs.
+
+A tovább gomb visszairányít a https://tesztallomas.hu-ra.
