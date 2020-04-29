@@ -88,6 +88,10 @@ A már elkezdődött (vagy akár be is fejeződött) vagy elég szabad kapacitá
 
 A Time Slot `usage` értékét megnöveljük az Appointmenthez tartozó Seatek számával. Ezt az értéket kézzel sosem módosítjuk, ezért az admin felületen le is van tiltva.
 
+Seat törlése során a Time Slot `usage`-ét csökkentjük 1-gyel.
+
+A Time Slot `usage` minimum értéke 0.
+
 A rögzítést végző felhasználónak vállalnia kell, hogy a kiválasztott helyszínen és időszakban megjelenik.
 
 ## Checkout
@@ -99,7 +103,7 @@ A webes vásárlásokhoz hasonlóan a Checkout screen a "vásárlást" összegz�
 
 A ceruzára kattintva az adott Seatet és a hozzátartozó SurveyAnswereket is módosítani lehet. Ebben az esetben a Survey screen Tovább gombja egyből a Checkoutra irányítja vissza a felhasználót.
 
-A törtlésre kattintva egy már rögzített Seatet és a hozzátartozó SurveyAnswereket is töröljük.
+A törtlésre kattintva egy már rögzített Seatet és a hozzátartozó SurveyAnswereket is töröljük. Seat törlése során a Time Slot `usage`-ét csökkentjük 1-gyel.
 
 # Payments
 
