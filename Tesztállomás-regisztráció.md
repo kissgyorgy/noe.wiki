@@ -4,6 +4,10 @@ A regisztráció a https://regisztracio.tesztallomas.hu weblapon érhető el.
 
 ## Appointment
 
+`MAX_SEAT_PER_APPOINTMENT = 5`
+
+Ez az érték mutatja, hogy maximum hány Seat tartozhat egy Appointmenthez.
+
 A regisztráció első lépése, a tesztelésre jelentkező elfogadja mind az [ÁSZF](https://tesztallomas.hu/aszf)-et, mind az [Adatvédelmi Szabályzat](https://tesztallomas.hu/adatkezeles)ot. 
 
 Az ÁSZF és Adatvédelmi Szabályzat elfogadása az Appointment összes Seat-jére vonatkozik, így az egyes embereknek nincs szükség külön-külön elfogadni ezeket, mert automatikusan megtörténik.
@@ -68,6 +72,8 @@ A kérdésekre adott válaszok is külön elmentésre kerülnek SurveyAnswer né
 A Seat és a hozzátartozó Survey kitöltése után a rögzítést végző személynek lehetősége van újabb Seatek felvételére.
 
 ![image](uploads/288878e54bac0b7e07e6c58d7e524afd/image.png)
+
+Amennyiben az adott Appointmenthez tartozó Seatek száma eléri a `MAX_SEATS_PER_APPOINTMENT`-et, úgy az új személy hozzáadása gomb disableddé válik.
 
 Amennyiben a Seat és a Survey nem létrehozás, hanem módosítás "módban" van, ami a Checkout screenről érhető el, úgy ez a screen nem látható, hanem a Survey mentése után egyből a Checkoutra irányít vissza.
 
