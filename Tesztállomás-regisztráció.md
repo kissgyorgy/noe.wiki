@@ -31,6 +31,12 @@ Annak a járműnek a rendszámát kell megadni, amellyel a helyszínre érkeznek
 
 ![image](uploads/011325c0bd65da2bfb98ec524517f0b9/image.png)
 
+Amennyiben a Checkoutról jön ide vissza a felhasználó, a rendszámot kicserélni, az eredeti screentől az alábbiakban tér el:
+- a helyszín ki van töltve a korábbi választással
+- a helyszín disabled, azaz nem lehet módosítani
+- a rendszám ki van töltve a korábbi választással
+- a Seat helyett, a Checkoutra irányít a Tovább gomb megnyomása után
+
 ## Seat
 
 A Seat jelenti az adott embert, aki a tesztelésre jelentkezik. Ezek a Seat-ek az Appointmentekhez tartoznak. Elsősorban a képen látható tulajdonságokkal rendelkeznek, ezeknek a kitöltése többnyire kötelező.
