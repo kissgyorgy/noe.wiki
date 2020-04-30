@@ -4,7 +4,7 @@ A regisztráció a https://regisztracio.tesztallomas.hu weblapon érhető el.
 
 ## Appointment
 
-`MAX_SEAT_PER_APPOINTMENT = 5`
+`MAX_SEATS_PER_APPOINTMENT = 5`
 
 Ez az érték mutatja, hogy maximum hány Seat tartozhat egy Appointmenthez.
 
