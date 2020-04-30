@@ -45,7 +45,7 @@ Az értesítési telefonszám és email cím kerül felhasználásra a teszt ere
 
 Alapértelmezetten a Seat email címe kitöltésre kerül az Appointmenthez megadott email címre, feltételezve, hogy Appointmentenkként egy ember intézi az egész folyamatot, beleértve a tesztek eredményének kézhezkapását. A Seat telefonszámával és email címével a mi rendszerünk semmit sem kezd.
 
-A TAJ kártyaszám megadása opcionális, mert csak beutaló esetén kötelező megadni. A rendszer a TAJ számot sem ellenőrzi.
+A TAJ kártyaszám megadása opcionális, mert csak beutaló esetén kötelező megadni. A TAJ mező csak számokat tartalmazhat. Amennyiben kitöltésre kerül, úgy 9 számjegyet kell tartalmaznia (`/[0-9]{9}/g`).
 
 > Jelenleg a beutaló funkció inaktív!
 
