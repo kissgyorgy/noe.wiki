@@ -111,6 +111,8 @@ A ceruzára kattintva az adott Seatet és a hozzátartozó SurveyAnswereket is m
 
 A törtlésre kattintva egy már rögzített Seatet és a hozzátartozó SurveyAnswereket is töröljük. Seat törlése során a Time Slot `usage`-ét csökkentjük 1-gyel.
 
+Minumum 1 Seatnek maradnia kell. Ennek megfelelően Seatek törlésére csak akkor van lehetőség, ha az adott Seat nem az utolsó Seat a hozzá tartozó Appointmentnél. Amennyiben összesen 1 Seat van, ezen a screenen a Seat törlése gomb nem elérhető.
+
 # Payments
 
 A fizetendő összeg megállapítása ezen a screenen történik.
