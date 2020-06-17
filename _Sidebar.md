@@ -2,7 +2,7 @@
 
 **Felhasználói útmutató**
 - [[Tesztállomás regisztráció]]
-- [[Mobile app személyzet számára]]
+- [[Személyzeti mobil app]]
 
 **Developer Guide**
 - [[Getting Started]]
