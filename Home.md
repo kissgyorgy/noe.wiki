@@ -4,7 +4,7 @@ a booking and patient management system for drive-through virology testing
 
 - **Felhasználói útmutató** (User Guide in Hungarian language)
   - [[Tesztállomás regisztráció]]
-  - [[Mobile app személyzet számára]]
+  - [[Személyzeti mobil app]]
 
 - **Developer Guide**
   - [[Getting Started]]
