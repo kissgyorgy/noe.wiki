@@ -1,4 +1,6 @@
-Documentation for project NOÉ
+# Documentation for project NOÉ
+a booking and patient management system for drive-through virology testing
+
 
 - **Felhasználói útmutató** (User Guide in Hungarian language)
   - [[Tesztállomás regisztráció]]
