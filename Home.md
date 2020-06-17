@@ -1,5 +1,4 @@
-# User Guide
-## Hungarian
+# User Guide (hungarian for now)
 - [[Tesztállomás regisztráció]]
 
 # Developer Guide
