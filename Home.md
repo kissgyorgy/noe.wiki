@@ -1,11 +1,12 @@
-# Felhasználói útmutató
-(User Guide in Hungarian language)
+# Documentation for project NOÉ 
+(Booking and patient management system for drive-through virology testing)
 
-- [[Tesztállomás regisztráció]]
-- [[Mobile app személyzet számára]]
+- **Felhasználói útmutató** (User Guide in Hungarian language)
+  - [[Tesztállomás regisztráció]]
+  - [[Mobile app személyzet számára]]
 
-# Developer Guide
-- [[Getting Started]]
-- [[Coding style]]
-- [[Seat QR codes]]
-- [[User Interface]]
+- **Developer Guide**
+  - [[Getting Started]]
+  - [[Coding style]]
+  - [[Seat QR codes]]
+  - [[User Interface]]
