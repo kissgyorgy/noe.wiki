@@ -1,10 +1,10 @@
-# Felhasználói útmutató
-(User Guide in Hungarian language)
+[[Home]]
 
+**Felhasználói útmutató**
 - [[Tesztállomás regisztráció]]
 - [[Mobile app személyzet számára]]
 
-# Developer Guide
+**Developer Guide**
 - [[Getting Started]]
 - [[Coding style]]
 - [[Seat QR codes]]
