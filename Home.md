@@ -5,3 +5,4 @@
 - [[Getting Started]]
 - [[Coding style]]
 - [[Seat QR codes]]
+- [[Design]]
