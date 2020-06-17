@@ -1,4 +1,6 @@
-# User Guide (hungarian for now)
+# Felhasználói útmutató
+(User Guide in Hungarian language)
+
 - [[Tesztállomás regisztráció]]
 - [[Mobile app személyzet számára]]
 
