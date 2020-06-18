@@ -1,5 +1,3 @@
-# Noe flow UX testing
-
 On-site participants:
 - Admitter
 - Traffic manager
